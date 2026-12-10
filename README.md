@@ -130,13 +130,15 @@ Based on the findings, the project identifies five areas for industry considerat
 
 The project includes:
 
-- Analytical Excel workbook.
-- Data preparation and quality review evidence.
-- Research and methodology documentation.
-- Findings and business recommendations.
-- Limitations and future work documentation.
-- A 13-slide project presentation.
-
+- [Analytical Excel Workbook](Nollywood_Box_Office_Research.xlsx)
+- [Data Preparation and Quality Review Evidence](Evidence/)
+- [Project Overview](01_Project_Overview.docx)
+- [Data Dictionary](02_Data_Dictionary.docx)
+- [Methodology Document](03_Methodology_Document.docx)
+- [Findings and Recommendations](04_Findings_and_Recommendations.docx)
+- [Limitations and Future Work](05_Limitations_and_Future_Work.docx)
+- [Project Presentation (PowerPoint)](Nollywood_Box_Office_Intelligence_2025.pptx)
+- [Project Presentation (PDF)](Nollywood_Box_Office_Intelligence_2025.pdf)
 ## Conclusion
 
 Nollywood Box Office Intelligence demonstrates how structured analysis of cinema box-office reporting data can provide insights into revenue distribution, audience performance, cinema reach, film origin and release timing.
